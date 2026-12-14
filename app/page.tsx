@@ -1,12 +1,5 @@
-
-import CollectionExplorer from "@/components/collection-explorer";
-
-export const metadata = {
-  title: "TCG NOW — Trading Card Archive",
-  description:
-    "Browse trading card collections, search cards, and manage your checklist.",
-};
+import { HomePage } from "@/components/draft-pages";
 
 export default function Home() {
-  return <CollectionExplorer />;
+  return <HomePage />;
 }
