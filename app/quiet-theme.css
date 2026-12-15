@@ -14,6 +14,7 @@ body{background:radial-gradient(ellipse at 5% 8%,#f8e7e5 0,transparent 26%),radi
 .hero .eyebrow,.page-hero .eyebrow{color:#ffc0b8}.hero h1 em{color:#ff7772}.hero-copy{color:#e7e3e3}
 .button-primary{background:linear-gradient(105deg,#ed625b,#c9343b);color:#fff;border-radius:10px;box-shadow:0 6px 18px #d94a4a3d,inset 0 1px #ffffff52}.button-primary:hover{background:linear-gradient(105deg,#f2766f,#d64046)}
 .button-secondary{border-radius:10px;border-color:#bbb;color:#282626}.button-secondary:hover{border-color:#d94a4a;color:#b83238}
+.hero .button-secondary{border-color:#ffffff80;background:#ffffff12;color:#fff}.hero .button-secondary:hover{border-color:#ffaaa5;background:#ffffff20;color:#fff}
 .section-heading h2{color:#242424}.section-label{color:#b63239}
 .notice-panel,.notice-panel.dark,.tool-card,.collection-card,.detail-card,.filter-bar,.archive-note,.notice-callout{border:1px solid #e7e1e0;border-radius:16px;background:linear-gradient(145deg,#fff,#fffafa);color:#242424;box-shadow:0 7px 22px #2617190e;transition:transform .2s,border-color .2s,box-shadow .2s}
 .notice-panel,.notice-panel.dark{border-top:3px solid #d94a4a}.notice-panel.dark{background:linear-gradient(145deg,#fff,#f7f1f1);border-top-color:#9e3037}

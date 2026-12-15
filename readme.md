@@ -9,7 +9,20 @@ npm install
 npm run dev
 ```
 
-The site is built with Next.js, React, and Tailwind CSS. The frontend draft does not connect to a database or API. Neo4j routes, the card importer, and database client packages have been removed while the future data model is being reconsidered.
+The site is built with Next.js, React, and Tailwind CSS. Its page content is still a visual draft with sample records. Neo4j routes and the old database client were removed as the project moved to a relational data model.
+
+## Backend foundation
+
+The application backend uses Neon PostgreSQL, Drizzle ORM, and Better Auth. Set the values from `.env.example` in an untracked `.env.local` file, then create the database schema:
+
+```bash
+npm run db:generate
+npm run db:migrate
+```
+
+The public API currently provides `GET /api/collections` (`q`, `sport` filters) and `GET /api/cards` (`collection`, optional `edition`, `q`, `page`, and `limit`). Signed-in collectors can use `GET` and `PUT /api/me/collection` to read and update owned-card quantities. Better Auth handles email/password sessions under `/api/auth/*`. Collection and card routes return HTTP 503 until `NEON_DATABASE_URL` is configured.
+
+The Drizzle schema covers sports, publishers, collections, country editions, subcollections, cards and their edition-specific overrides, players, teams, player/team history, account sessions, owned cards, and public database notices. Catalogue seeding and production email verification still need to be configured before the database can serve the full archive.
 
 ## Pages in this draft
 
