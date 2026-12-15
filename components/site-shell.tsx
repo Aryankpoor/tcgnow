@@ -18,7 +18,7 @@ export function SiteHeader() {
     <div className="announcement"><Sparkles size={12}/> Collector-built archive · free to explore <Sparkles size={12}/></div>
     <header className="navbar">
       <div className="nav-main">
-        <Link className="brand" href="/"><span className="brand-mark">T</span><span>TCG<span style={{color:"var(--pink)"}}>NOW</span></span></Link>
+        <Link className="brand" href="/"><span className="brand-mark">T</span><span>TCG<span style={{color:"var(--brand-blue)"}}>NOW</span></span></Link>
         <nav className="nav-links" aria-label="Main navigation">
           <div className="nav-item"><Link className="nav-link" href="/collections">Topps <ArrowDown size={13}/></Link><PublisherMenu publisher="Topps"/></div>
           <div className="nav-item"><Link className="nav-link" href="/collections?publisher=panini">Panini <ArrowDown size={13}/></Link><PublisherMenu publisher="Panini"/></div>
