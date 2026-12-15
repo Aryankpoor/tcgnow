@@ -18,11 +18,12 @@ The application backend uses Neon PostgreSQL, Drizzle ORM, and Better Auth. Set 
 ```bash
 npm run db:generate
 npm run db:migrate
+npm run db:import
 ```
 
 The public API currently provides `GET /api/collections` (`q`, `sport` filters) and `GET /api/cards` (`collection`, optional `edition`, `q`, `page`, and `limit`). Signed-in collectors can use `GET` and `PUT /api/me/collection` to read and update owned-card quantities. Better Auth handles email/password sessions under `/api/auth/*`. Collection and card routes return HTTP 503 until `NEON_DATABASE_URL` is configured.
 
-The Drizzle schema covers sports, publishers, collections, country editions, subcollections, cards and their edition-specific overrides, players, teams, player/team history, account sessions, owned cards, and public database notices. Catalogue seeding and production email verification still need to be configured before the database can serve the full archive.
+The Drizzle schema covers sports, publishers, collections, country editions, subcollections, cards and their edition-specific overrides, players, teams, player/team history, account sessions, owned cards, and public database notices. `db:import` idempotently imports the existing per-collection JSON checklists under `public/data` and creates a default edition for each source list. Player and team facts remain unset unless the source data explicitly provides them; the raw fields are retained in each card's attributes.
 
 ## Pages in this draft
 
