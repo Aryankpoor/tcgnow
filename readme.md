@@ -1,6 +1,6 @@
 # TCGNow
 
-TCGNow is a collector focused archive for trading card collections and the sports people and teams represented in them. This branch is the first multi-page website draft. It uses sample display records and keeps account, search, comparison, and collection actions as visual prototypes.
+TCGNow is a collector focused archive for trading card collections and the sports people and teams represented in them. The interface now shows empty catalogue states instead of invented sample records while the real catalogue is being connected.
 
 ## Run locally
 
@@ -9,7 +9,7 @@ npm install
 npm run dev
 ```
 
-The site is built with Next.js, React, and Tailwind CSS. Its page content is still a visual draft with sample records. Neo4j routes and the old database client were removed as the project moved to a relational data model.
+The site is built with Next.js, React, and Tailwind CSS. Neo4j routes and the old database client were removed as the project moved to a relational data model.
 
 ## Backend foundation
 
@@ -31,8 +31,8 @@ The Drizzle schema covers sports, publishers, collections, country editions, sub
 - Player and team directories and profiles
 - Collection comparison and Topps Now
 - Account, settings, privacy, and about
-- Archived leaderboard placeholder
+- Archived leaderboard
 
 ## Existing source material
 
-Files under `public/data/` are retained as source assets for future catalog work. Where present, PDF files can be opened directly from the collection page. The sample card rows and profile facts shown in the UI are illustrative and are not verified catalog records.
+Files under `public/data/` contain the collected checklist JSON and binder material source files. These are preserved as the source dataset and imported into Neon with `npm run db:import`; they are not placeholder data. The website pages currently display empty states until catalogue records are connected to those views.
