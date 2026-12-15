@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { ArrowDown, ArrowUpRight, Search, Sparkles } from "lucide-react";
+import { ArrowDown, ArrowUpRight, Search } from "lucide-react";
 
 function PublisherMenu({ publisher }: { publisher: string }) {
   return <div className="nav-menu">
@@ -15,7 +15,6 @@ function PublisherMenu({ publisher }: { publisher: string }) {
 
 export function SiteHeader() {
   return <>
-    <div className="announcement"><Sparkles size={12}/> Collector-built archive · free to explore <Sparkles size={12}/></div>
     <header className="navbar">
       <div className="nav-main">
         <Link className="brand" href="/"><span className="brand-mark">T</span><span>TCG<span style={{color:"var(--brand-blue)"}}>NOW</span></span></Link>
